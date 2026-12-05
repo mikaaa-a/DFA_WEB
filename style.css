@@ -1,0 +1,53 @@
+* { box-sizing: border-box; }
+:root { --navy:#14243b; --blue:#2864dc; --muted:#65748b; --line:#e5eaf1; --bg:#f4f7fb; }
+body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:var(--navy); }
+.topbar { height:76px; display:flex; align-items:center; gap:13px; padding:0 max(6%, calc((100% - 1060px)/2)); background:#fff; border-bottom:1px solid var(--line); }
+.brand-mark { width:42px; height:42px; border-radius:12px; background:#eaf0ff; color:var(--blue); display:grid; place-items:center; font-weight:800; }
+.brand-name { font-weight:750; font-size:16px; }
+.brand-subtitle { color:var(--muted); font-size:12px; margin-top:4px; }
+.container { max-width:1000px; margin:0 auto; padding:46px 22px 30px; }
+.hero { text-align:center; max-width:700px; margin:0 auto 30px; }
+.eyebrow { color:var(--blue); letter-spacing:1.6px; font-size:11px; font-weight:800; }
+h1 { font-size:clamp(30px,5vw,44px); margin:13px 0; letter-spacing:-1.2px; }
+h1 span { color:var(--blue); }
+.hero p,.section-title p { color:var(--muted); line-height:1.6; }
+.panel { background:#fff; border:1px solid var(--line); border-radius:18px; padding:28px; box-shadow:0 12px 35px rgba(24,48,84,.06); }
+.panel-heading { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; margin-bottom:25px; }
+h2 { margin:0 0 8px; font-size:21px; }
+.panel-heading p,.trace-wrap p { margin:0; color:var(--muted); font-size:13px; }
+.tag { background:#edf3ff; color:#2858b8; border-radius:30px; padding:8px 12px; font-size:12px; font-weight:700; white-space:nowrap; }
+label { display:block; font-size:13px; font-weight:700; margin-bottom:9px; }
+.input-row { display:flex; gap:10px; }
+input { min-width:0; flex:1; border:1px solid #ccd5e2; border-radius:10px; padding:14px 15px; font-size:16px; outline:none; }
+input:focus { border-color:var(--blue); box-shadow:0 0 0 3px #2864dc18; }
+button { cursor:pointer; font-weight:700; }
+.input-row button { border:0; border-radius:10px; padding:0 22px; color:#fff; background:var(--blue); }
+.input-row button:hover { background:#1e50b6; }
+.hint { color:var(--muted); font-size:12px; margin-top:9px; }
+.result { margin-top:22px; padding:16px 18px; border-radius:12px; display:flex; flex-direction:column; gap:5px; }
+.result strong { font-size:14px; letter-spacing:.5px; }
+.result span,.result small { font-size:13px; line-height:1.5; }
+.result small { opacity:.8; }
+.accepted { background:#eaf8f0; color:#176b3b; border:1px solid #c8ead5; }
+.rejected,.invalid { background:#fff0ef; color:#a52e2a; border:1px solid #f3d0cd; }
+.trace-wrap { margin-top:22px; }
+.trace-wrap h3 { margin:0 0 6px; font-size:15px; }
+.trace { display:flex; flex-wrap:wrap; gap:8px; margin-top:13px; }
+.trace-step { background:#f2f5fa; border:1px solid var(--line); border-radius:9px; padding:9px 11px; font-size:12px; display:flex; gap:9px; align-items:center; }
+.trace-symbol { width:22px; height:22px; display:grid; place-items:center; border-radius:6px; background:#fff; color:var(--blue); font-weight:800; }
+.examples,.explain { margin-top:34px; }
+.section-title { margin-bottom:15px; }
+.section-title h2 { margin-bottom:4px; }
+.section-title p { margin:0; font-size:13px; }
+.example-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+.example { display:flex; justify-content:space-between; align-items:center; background:#fff; border:1px solid var(--line); border-radius:10px; padding:13px; }
+.example code { font-size:15px; font-weight:700; }
+.example span { font-size:11px; font-weight:700; }
+.example.good span { color:#16834a; }
+.example.bad span { color:#c34a43; }
+.explain-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.explain-grid article { background:#fff; border:1px solid var(--line); border-radius:12px; padding:17px; }
+.explain-grid b { color:var(--blue); font-size:13px; }
+.explain-grid p { color:var(--muted); font-size:13px; line-height:1.55; margin-bottom:0; }
+footer { text-align:center; color:#8995a7; font-size:11px; padding:35px 0 5px; }
+@media(max-width:650px) { .container{padding:30px 15px}.panel{padding:20px}.panel-heading{flex-direction:column}.input-row{flex-direction:column}.input-row button{padding:14px}.example-grid{grid-template-columns:repeat(2,1fr)}.explain-grid{grid-template-columns:1fr} }
